@@ -1,0 +1,23 @@
+# Node / Dependencies
+node_modules/
+.pnpm-store/
+
+# Backups & Temp folders
+_archive/
+.backup_*/
+.backup*/
+.pre_launch_backup/
+*.bak
+*.bak2
+supabase/.temp/
+
+# Environment secrets
+.env
+.env.*
+*.secret
+
+# Logs & OS metadata
+*.log
+.DS_Store
+Thumbs.db
+
